@@ -1,0 +1,6 @@
+id, clienteId, Producto, Cantidad
+1,1,Tesla Model X,1,000000
+2,1,Xpeng X9,1,000000
+3,2,Xiaomi SU7,1,000000
+4,2,Xiaomi YU7,1,000000
+5,3,Toyota Hiace 2025,1,000000
